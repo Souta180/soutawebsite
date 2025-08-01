@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Girlfriend Day</title>
+  <style>
+    body {
+      background: linear-gradient(#ffe6f0, #fff0f5);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #5a2a60;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #d63384;
+      margin-bottom: 10px;
+      animation: slideDown 1s ease-out;
+    }
+
+    .heart {
+      font-size: 2.5em;
+      color: #ff4d6d;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    .letter {
+      background-color: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 700px;
+      margin: 30px auto;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      animation: fadeIn 2.5s ease-in;
+    }
+
+    .signature {
+      margin-top: 40px;
+      font-style: italic;
+      font-size: 1.2em;
+    }
+
+    .surprise-button {
+      margin-top: 30px;
+      background-color: #ff66a3;
+      border: none;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .surprise-button:hover {
+      background-color: #ff3385;
+    }
+
+    .surprise-message {
+      margin-top: 30px;
+      display: none;
+      font-size: 1.2em;
+      color: #c2185b;
+      animation: fadeIn 1s ease-in forwards;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Happy Girlfriend Day! 💖</h1>
+  <div class="heart">💌</div>
+
+  <div class="letter">
+    <p>My Dearest Love,</p>
+
+    <p>
+      On this special day, I just want to tell you how much you mean to me. 
+      Every moment with you feels like a beautiful dream I never want to wake up from.
+      Your smile lights up my world, and your love fills my heart in ways words can’t fully express.
+    </p>
+
+    <p>
+      Thank you for being my strength, my comfort, and my happiness. 
+      I’m so lucky to have you in my life and I promise to always love you, care for you, and stand by you no matter what.
+    </p>
+
+    <p>
+      You’re not just my girlfriend—you’re my best friend, my inspiration, and my everything.
+    </p>
+
+    <p class="signature">
+      With all my love,<br/>
+      ❤️ Your Love
+    </p>
+
+    <button class="surprise-button" onclick="revealSurprise()">Click for a Surprise 🎁</button>
+    <div id="surprise" class="surprise-message">
+      You are the best thing that ever happened to me! 💕 I can’t wait to spend forever with you. 🌹
+    </div>
+  </div>
+
+  <script>
+    function revealSurprise() {
+      document.getElementById('surprise').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
